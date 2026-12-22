@@ -1,0 +1,1 @@
+{"modules":{"jira:globalPage":[{"key":"meridian-global-page","resource":"main","title":"Meridian"}]},"resources":[{"key":"main","path":"static/hello-world/build"}],"app":{"runtime":{"name":"nodejs24.x","memoryMB":256,"architecture":"arm64"},"id":"ari:cloud:ecosystem::app/150137e3-68f3-4898-951c-c2c4a0b714b2"}}
